@@ -1,70 +1,70 @@
 {
   "rpc_healthy": true,
-  "epoch": 1104,
-  "absolute_slot": 477291791,
-  "block_height": 455302493,
-  "slot_index": 363791,
+  "epoch": 1105,
+  "absolute_slot": 477507632,
+  "block_height": 455518113,
+  "slot_index": 147632,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 84.21,
-  "transactions_count": 569622109968,
-  "epoch_hours_remaining": 7.6,
-  "tps_avg": 1587.2,
-  "slot_time_avg_s": 0.2147,
+  "epoch_progress_pct": 34.17,
+  "transactions_count": 569712915987,
+  "epoch_hours_remaining": 31.6,
+  "tps_avg": 2696.5,
+  "slot_time_avg_s": 0.2152,
   "median_priority_fee_microlamports": 0.0,
-  "validators_active": 639,
-  "validators_delinquent": 34,
-  "total_stake_sol": 422585461.0,
-  "delinquent_stake_pct": 0.088,
-  "avg_commission_pct": 13.2,
+  "validators_active": 636,
+  "validators_delinquent": 37,
+  "total_stake_sol": 420381217.0,
+  "delinquent_stake_pct": 0.215,
+  "avg_commission_pct": 13.1,
   "top_validators": [
     {
       "name": "he1iusun\u2026",
-      "stake_sol": 16786177.0,
+      "stake_sol": 16534505.0,
       "commission": 0
     },
     {
       "name": "CcaHc2L4\u2026",
-      "stake_sol": 16323681.0,
+      "stake_sol": 15961737.0,
       "commission": 7
     },
     {
       "name": "3N7s9zXM\u2026",
-      "stake_sol": 11610276.0,
+      "stake_sol": 11618887.0,
       "commission": 0
     },
     {
       "name": "8GbwASqd\u2026",
-      "stake_sol": 10147349.0,
+      "stake_sol": 10148858.0,
       "commission": 0
     },
     {
       "name": "51JBzSTU\u2026",
-      "stake_sol": 9942453.0,
+      "stake_sol": 9955170.0,
       "commission": 10
     },
     {
-      "name": "CatzoSMU\u2026",
-      "stake_sol": 9623623.0,
-      "commission": 5
-    },
-    {
       "name": "26pV97Ce\u2026",
-      "stake_sol": 9125958.0,
+      "stake_sol": 9122522.0,
       "commission": 7
     },
     {
+      "name": "CatzoSMU\u2026",
+      "stake_sol": 8883102.0,
+      "commission": 5
+    },
+    {
       "name": "9QU2QSxh\u2026",
-      "stake_sol": 8081405.0,
+      "stake_sol": 8082522.0,
       "commission": 7
     },
     {
       "name": "DumiCKHV\u2026",
-      "stake_sol": 6950320.0,
+      "stake_sol": 6950725.0,
       "commission": 0
     },
     {
       "name": "CvSb7wdQ\u2026",
-      "stake_sol": 6745202.0,
+      "stake_sol": 6473754.0,
       "commission": 5
     }
   ],
@@ -428,14 +428,14 @@
     ],
     [
       1796342400,
-      4394388417
+      4230170325
     ]
   ],
-  "tvl_usd": 4394388417,
-  "tvl_7d_change_pct": -5.04,
-  "tvl_30d_change_pct": -18.42,
-  "stablecoin_supply_usd": 11632991953.0,
-  "stablecoin_supply_usd_pegged_usd": 11548100472.0,
+  "tvl_usd": 4230170325,
+  "tvl_7d_change_pct": -8.59,
+  "tvl_30d_change_pct": -21.47,
+  "stablecoin_supply_usd": 12141508654.0,
+  "stablecoin_supply_usd_pegged_usd": 12047001838.0,
   "dex_volume_history": [
     [
       1793836800,
@@ -551,25 +551,24 @@
     ],
     [
       1796256000,
-      1343570177.0
+      2532778956.0
     ],
     [
       1796342400,
-      1316594680.0
+      2266657080.0
     ]
   ],
-  "dex_volume_24h_usd": 1316594680.0,
-  "dex_volume_7d_avg_usd": 1121863652.0,
+  "dex_volume_24h_usd": 2266657080.0,
+  "dex_volume_7d_avg_usd": 1291750620.0,
   "fees_24h_usd": 440978,
   "fees_30d_usd": 12284548,
-  "sol_price_usd": 67.86,
-  "sol_price_24h_change_pct": 1.96,
-  "sol_market_cap_usd": 40225058338.47499,
-  "collected_at": "2026-12-04 07:35",
-  "collected_at_ts": 1796369723,
-  "tvl_24h_change_pct": -4.67,
+  "sol_price_usd": 61.07,
+  "sol_price_24h_change_pct": -9.52,
+  "sol_market_cap_usd": 36294395783.15217,
+  "collected_at": "2026-12-04 20:26",
+  "collected_at_ts": 1796416015,
+  "tvl_24h_change_pct": -8.23,
   "tps_history": [
-    1678.0,
     2347.7,
     2218.3,
     1506.5,
@@ -598,10 +597,10 @@
     1318.4,
     2061.8,
     1978.6,
-    2474.9
+    2474.9,
+    1587.2
   ],
   "price_history": [
-    75.23,
     73.96,
     73.64,
     75.08,
@@ -630,6 +629,7 @@
     71.98,
     72.1,
     72.26,
-    68.23
+    68.23,
+    67.86
   ]
 }
