@@ -1,79 +1,75 @@
 {
   "rpc_healthy": true,
-  "epoch": 1111,
-  "absolute_slot": 480143473,
-  "block_height": 458151085,
-  "slot_index": 191473,
+  "epoch": 1112,
+  "absolute_slot": 480485605,
+  "block_height": 458493020,
+  "slot_index": 101605,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 44.32,
-  "transactions_count": 570708812323,
-  "epoch_hours_remaining": 26.7,
-  "tps_avg": 1892.8,
-  "slot_time_avg_s": 0.2143,
+  "epoch_progress_pct": 23.52,
+  "transactions_count": 570837979642,
+  "epoch_hours_remaining": 36.7,
+  "tps_avg": 1327.4,
+  "slot_time_avg_s": 0.2142,
   "median_priority_fee_microlamports": 0.0,
-  "validators_active": 636,
-  "validators_delinquent": 42,
-  "total_stake_sol": 412165877.0,
-  "delinquent_stake_pct": 0.02,
-  "avg_commission_pct": 13.4,
+  "validators_active": 635,
+  "validators_delinquent": 46,
+  "total_stake_sol": 414695851.0,
+  "delinquent_stake_pct": 0.231,
+  "avg_commission_pct": 13.6,
   "top_validators": [
     {
       "name": "he1iusun\u2026",
-      "stake_sol": 16336394.0,
+      "stake_sol": 16346658.0,
       "commission": 0
     },
     {
       "name": "CcaHc2L4\u2026",
-      "stake_sol": 16316860.0,
+      "stake_sol": 16329427.0,
       "commission": 7
     },
     {
       "name": "3N7s9zXM\u2026",
-      "stake_sol": 11404734.0,
+      "stake_sol": 11401710.0,
       "commission": 0
     },
     {
       "name": "51JBzSTU\u2026",
-      "stake_sol": 10173284.0,
+      "stake_sol": 10238975.0,
       "commission": 10
     },
     {
       "name": "8GbwASqd\u2026",
-      "stake_sol": 9966167.0,
+      "stake_sol": 9968109.0,
       "commission": 0
     },
     {
       "name": "26pV97Ce\u2026",
-      "stake_sol": 8978085.0,
+      "stake_sol": 8988782.0,
       "commission": 7
     },
     {
       "name": "CatzoSMU\u2026",
-      "stake_sol": 8949201.0,
+      "stake_sol": 8928114.0,
       "commission": 5
     },
     {
       "name": "9QU2QSxh\u2026",
-      "stake_sol": 7984247.0,
+      "stake_sol": 7985455.0,
       "commission": 7
     },
     {
       "name": "DumiCKHV\u2026",
-      "stake_sol": 6909490.0,
+      "stake_sol": 6910242.0,
       "commission": 0
     },
     {
       "name": "DdCNGDpP\u2026",
-      "stake_sol": 6449307.0,
+      "stake_sol": 6461344.0,
       "commission": 5
     }
   ],
   "validators_for_33pct_stake": 18,
   "tvl_history": [
-    [
-      1789257600,
-      5910648411
-    ],
     [
       1789344000,
       5840224619
@@ -428,19 +424,19 @@
     ],
     [
       1796947200,
-      3994848907
+      4028408066
+    ],
+    [
+      1797033600,
+      4006652207
     ]
   ],
-  "tvl_usd": 3994848907,
-  "tvl_7d_change_pct": -11.03,
-  "tvl_30d_change_pct": -21.39,
-  "stablecoin_supply_usd": 12786823641.0,
-  "stablecoin_supply_usd_pegged_usd": 12691280277.0,
+  "tvl_usd": 4006652207,
+  "tvl_7d_change_pct": 0.11,
+  "tvl_30d_change_pct": -21.26,
+  "stablecoin_supply_usd": 12971202221.0,
+  "stablecoin_supply_usd_pegged_usd": 12873671251.0,
   "dex_volume_history": [
-    [
-      1794441600,
-      1529675145
-    ],
     [
       1794528000,
       1587442155.0
@@ -551,25 +547,28 @@
     ],
     [
       1796860800,
-      585663209.0
+      1106304857.0
     ],
     [
       1796947200,
-      534744146.0
+      590147016.0
+    ],
+    [
+      1797033600,
+      584208577.0
     ]
   ],
-  "dex_volume_24h_usd": 534744146.0,
-  "dex_volume_7d_avg_usd": 1452121044.0,
-  "fees_24h_usd": 311632,
-  "fees_30d_usd": 11396820,
-  "sol_price_usd": 56.77,
-  "sol_price_24h_change_pct": -4.76,
-  "sol_market_cap_usd": 33732053974.702213,
-  "collected_at": "2026-12-11 08:58",
-  "collected_at_ts": 1796979481,
-  "tvl_24h_change_pct": -7.82,
+  "dex_volume_24h_usd": 584208577.0,
+  "dex_volume_7d_avg_usd": 1274135744.0,
+  "fees_24h_usd": 314114,
+  "fees_30d_usd": 11209680,
+  "sol_price_usd": 57.89,
+  "sol_price_24h_change_pct": 0.17,
+  "sol_market_cap_usd": 34404349086.0075,
+  "collected_at": "2026-12-12 05:21",
+  "collected_at_ts": 1797052882,
+  "tvl_24h_change_pct": 0.3,
   "tps_history": [
-    1413.8,
     2045.2,
     1178.1,
     1813.4,
@@ -598,10 +597,10 @@
     2220.2,
     1355.6,
     2120.9,
-    1300.7
+    1300.7,
+    1892.8
   ],
   "price_history": [
-    71.85,
     72.09,
     71.28,
     69.33,
@@ -630,6 +629,7 @@
     59.67,
     59.1,
     61.8,
-    60.23
+    60.23,
+    56.77
   ]
 }
