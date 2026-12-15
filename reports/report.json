@@ -1,79 +1,75 @@
 {
   "rpc_healthy": true,
-  "epoch": 1114,
-  "absolute_slot": 481325565,
-  "block_height": 459330325,
-  "slot_index": 77565,
+  "epoch": 1115,
+  "absolute_slot": 481760813,
+  "block_height": 459763591,
+  "slot_index": 80813,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 17.95,
-  "transactions_count": 571107895609,
-  "epoch_hours_remaining": 39.4,
-  "tps_avg": 1953.6,
-  "slot_time_avg_s": 0.218,
+  "epoch_progress_pct": 18.71,
+  "transactions_count": 571282368775,
+  "epoch_hours_remaining": 39.0,
+  "tps_avg": 1196.8,
+  "slot_time_avg_s": 0.2168,
   "median_priority_fee_microlamports": 0.0,
-  "validators_active": 629,
-  "validators_delinquent": 53,
-  "total_stake_sol": 414590813.0,
-  "delinquent_stake_pct": 3.97,
-  "avg_commission_pct": 13.4,
+  "validators_active": 635,
+  "validators_delinquent": 47,
+  "total_stake_sol": 414872773.0,
+  "delinquent_stake_pct": 0.223,
+  "avg_commission_pct": 13.5,
   "top_validators": [
     {
-      "name": "he1iusun\u2026",
-      "stake_sol": 16457490.0,
-      "commission": 0
-    },
-    {
       "name": "CcaHc2L4\u2026",
-      "stake_sol": 16351297.0,
+      "stake_sol": 16495182.0,
       "commission": 7
     },
     {
-      "name": "3N7s9zXM\u2026",
-      "stake_sol": 11114374.0,
+      "name": "he1iusun\u2026",
+      "stake_sol": 16378457.0,
       "commission": 0
     },
     {
+      "name": "3N7s9zXM\u2026",
+      "stake_sol": 11161811.0,
+      "commission": 0
+    },
+    {
+      "name": "51JBzSTU\u2026",
+      "stake_sol": 10337340.0,
+      "commission": 10
+    },
+    {
       "name": "8GbwASqd\u2026",
-      "stake_sol": 9972248.0,
+      "stake_sol": 9973181.0,
       "commission": 0
     },
     {
       "name": "26pV97Ce\u2026",
-      "stake_sol": 8979716.0,
+      "stake_sol": 9154687.0,
       "commission": 7
     },
     {
       "name": "CatzoSMU\u2026",
-      "stake_sol": 8868352.0,
+      "stake_sol": 8879307.0,
       "commission": 5
     },
     {
       "name": "9QU2QSxh\u2026",
-      "stake_sol": 8055889.0,
+      "stake_sol": 8071577.0,
       "commission": 7
     },
     {
       "name": "DumiCKHV\u2026",
-      "stake_sol": 6913854.0,
+      "stake_sol": 6919730.0,
       "commission": 0
     },
     {
       "name": "DdCNGDpP\u2026",
-      "stake_sol": 6471853.0,
+      "stake_sol": 6454112.0,
       "commission": 5
-    },
-    {
-      "name": "GHViLgbr\u2026",
-      "stake_sol": 6156089.0,
-      "commission": 10
     }
   ],
-  "validators_for_33pct_stake": 20,
+  "validators_for_33pct_stake": 18,
   "tvl_history": [
-    [
-      1789516800,
-      5729992685
-    ],
     [
       1789603200,
       5787108776
@@ -428,19 +424,19 @@
     ],
     [
       1797206400,
-      4014455248
+      4006737665
+    ],
+    [
+      1797292800,
+      3873482258
     ]
   ],
-  "tvl_usd": 4014455248,
-  "tvl_7d_change_pct": -3.99,
-  "tvl_30d_change_pct": -18.11,
-  "stablecoin_supply_usd": 13034427430.0,
-  "stablecoin_supply_usd_pegged_usd": 12936305091.0,
+  "tvl_usd": 3873482258,
+  "tvl_7d_change_pct": -5.73,
+  "tvl_30d_change_pct": -17.1,
+  "stablecoin_supply_usd": 12771110352.0,
+  "stablecoin_supply_usd_pegged_usd": 12671463958.0,
   "dex_volume_history": [
-    [
-      1794700800,
-      1364731282.0
-    ],
     [
       1794787200,
       1484978952.0
@@ -551,25 +547,28 @@
     ],
     [
       1797120000,
-      362545666.0
+      663931112.0
     ],
     [
       1797206400,
-      384060954.0
+      521521028.0
+    ],
+    [
+      1797292800,
+      527906424.0
     ]
   ],
-  "dex_volume_24h_usd": 384060954.0,
-  "dex_volume_7d_avg_usd": 1007497468.0,
-  "fees_24h_usd": 248277,
-  "fees_30d_usd": 10811369,
-  "sol_price_usd": 57.89,
-  "sol_price_24h_change_pct": -0.22,
-  "sol_market_cap_usd": 34407640758.34955,
-  "collected_at": "2026-12-14 07:26",
-  "collected_at_ts": 1797233189,
-  "tvl_24h_change_pct": 0.13,
+  "dex_volume_24h_usd": 527906424.0,
+  "dex_volume_7d_avg_usd": 919788530.0,
+  "fees_24h_usd": 302796,
+  "fees_30d_usd": 10749054,
+  "sol_price_usd": 55.58,
+  "sol_price_24h_change_pct": -2.79,
+  "sol_market_cap_usd": 33099524196.65109,
+  "collected_at": "2026-12-15 09:39",
+  "collected_at_ts": 1797327593,
+  "tvl_24h_change_pct": -3.51,
   "tps_history": [
-    1657.5,
     2412.5,
     1303.8,
     1839.1,
@@ -598,10 +597,10 @@
     1892.8,
     1327.4,
     1780.0,
-    1237.7
+    1237.7,
+    1953.6
   ],
   "price_history": [
-    68.46,
     70.42,
     70.8,
     71.31,
@@ -630,6 +629,7 @@
     56.77,
     57.89,
     57.65,
-    57.35
+    57.35,
+    57.89
   ]
 }
