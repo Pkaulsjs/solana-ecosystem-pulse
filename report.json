@@ -1,70 +1,70 @@
 {
   "rpc_healthy": true,
-  "epoch": 1116,
-  "absolute_slot": 482479605,
-  "block_height": 460481697,
-  "slot_index": 367605,
+  "epoch": 1117,
+  "absolute_slot": 482607028,
+  "block_height": 460609074,
+  "slot_index": 63028,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 85.09,
-  "transactions_count": 571565777371,
-  "epoch_hours_remaining": 7.2,
-  "tps_avg": 1524.3,
-  "slot_time_avg_s": 0.2141,
+  "epoch_progress_pct": 14.59,
+  "transactions_count": 571603967087,
+  "epoch_hours_remaining": 41.0,
+  "tps_avg": 1542.5,
+  "slot_time_avg_s": 0.2146,
   "median_priority_fee_microlamports": 0.0,
-  "validators_active": 637,
+  "validators_active": 638,
   "validators_delinquent": 45,
-  "total_stake_sol": 415897404.0,
-  "delinquent_stake_pct": 0.034,
-  "avg_commission_pct": 13.8,
+  "total_stake_sol": 413133586.0,
+  "delinquent_stake_pct": 0.012,
+  "avg_commission_pct": 13.4,
   "top_validators": [
     {
       "name": "CcaHc2L4\u2026",
-      "stake_sol": 16501859.0,
+      "stake_sol": 16516919.0,
       "commission": 7
     },
     {
       "name": "he1iusun\u2026",
-      "stake_sol": 16384367.0,
+      "stake_sol": 16375158.0,
       "commission": 0
     },
     {
       "name": "3N7s9zXM\u2026",
-      "stake_sol": 11056443.0,
+      "stake_sol": 11059286.0,
       "commission": 0
     },
     {
       "name": "51JBzSTU\u2026",
-      "stake_sol": 10352948.0,
+      "stake_sol": 10366289.0,
       "commission": 10
     },
     {
       "name": "8GbwASqd\u2026",
-      "stake_sol": 9978660.0,
+      "stake_sol": 9980527.0,
       "commission": 0
     },
     {
       "name": "26pV97Ce\u2026",
-      "stake_sol": 9145846.0,
+      "stake_sol": 9151826.0,
       "commission": 7
     },
     {
       "name": "CatzoSMU\u2026",
-      "stake_sol": 8903590.0,
+      "stake_sol": 8907483.0,
       "commission": 5
     },
     {
       "name": "9QU2QSxh\u2026",
-      "stake_sol": 8059707.0,
+      "stake_sol": 8073209.0,
       "commission": 7
     },
     {
       "name": "DumiCKHV\u2026",
-      "stake_sol": 6920373.0,
+      "stake_sol": 6932691.0,
       "commission": 0
     },
     {
       "name": "DdCNGDpP\u2026",
-      "stake_sol": 6470953.0,
+      "stake_sol": 6498498.0,
       "commission": 5
     }
   ],
@@ -424,18 +424,18 @@
     ],
     [
       1797379200,
-      3862920968
+      3863018156
     ],
     [
       1797465600,
-      3874047798
+      3953919244
     ]
   ],
-  "tvl_usd": 3874047798,
-  "tvl_7d_change_pct": -8.98,
-  "tvl_30d_change_pct": -18.58,
-  "stablecoin_supply_usd": 12727765055.0,
-  "stablecoin_supply_usd_pegged_usd": 12629425425.0,
+  "tvl_usd": 3953919244,
+  "tvl_7d_change_pct": -7.11,
+  "tvl_30d_change_pct": -16.9,
+  "stablecoin_supply_usd": 12708586047.0,
+  "stablecoin_supply_usd_pegged_usd": 12609506902.0,
   "dex_volume_history": [
     [
       1794960000,
@@ -455,95 +455,95 @@
     ],
     [
       1795305600,
-      978778854.0
+      978160863.0
     ],
     [
       1795392000,
-      1809178152.0
+      1806279394.0
     ],
     [
       1795478400,
-      1459289084.0
+      1458059216.0
     ],
     [
       1795564800,
-      1514078664.0
+      1513880203.0
     ],
     [
       1795651200,
-      871708411.0
+      871335932.0
     ],
     [
       1795737600,
-      1032439264.0
+      1034832429.0
     ],
     [
       1795824000,
-      808036295.0
+      809335586.0
     ],
     [
       1795910400,
-      956865148.0
+      958456387.0
     ],
     [
       1795996800,
-      1238905987.0
+      1241013441.0
     ],
     [
       1796083200,
-      1314489203.0
+      1323167249.0
     ],
     [
       1796169600,
-      1163885151.0
+      1180189941.0
     ],
     [
       1796256000,
-      2532805805.0
+      2539756802.0
     ],
     [
       1796342400,
-      2356686411.0
+      2355668506.0
     ],
     [
       1796428800,
-      2229405444.0
+      2228012066.0
     ],
     [
       1796515200,
-      1201307553.0
+      1200468378.0
     ],
     [
       1796601600,
-      1436877168.0
+      1435992296.0
     ],
     [
       1796688000,
-      1036987662.0
+      1036322073.0
     ],
     [
       1796774400,
-      1317957932.0
+      1317632476.0
     ],
     [
       1796860800,
-      1106310562.0
+      1106167995.0
     ],
     [
       1796947200,
-      1107681971.0
+      1107362503.0
     ],
     [
       1797033600,
-      684157260.0
+      684147070.0
     ],
     [
       1797120000,
-      663931898.0
+      663384582.0
     ],
     [
       1797206400,
-      972034132.0
+      971862860.0
     ],
     [
       1797292800,
@@ -551,25 +551,24 @@
     ],
     [
       1797379200,
-      587526404.0
+      1135754119.0
     ],
     [
       1797465600,
-      575060836.0
+      1097815110.0
     ]
   ],
-  "dex_volume_24h_usd": 575060836.0,
-  "dex_volume_7d_avg_usd": 884349249.0,
+  "dex_volume_24h_usd": 1097815110.0,
+  "dex_volume_7d_avg_usd": 962497377.0,
   "fees_24h_usd": 301343,
   "fees_30d_usd": 10541801,
-  "sol_price_usd": 55.48,
-  "sol_price_24h_change_pct": -0.73,
-  "sol_market_cap_usd": 33052654396.9083,
-  "collected_at": "2026-12-17 04:58",
-  "collected_at_ts": 1797483505,
-  "tvl_24h_change_pct": -0.52,
+  "sol_price_usd": 56.99,
+  "sol_price_24h_change_pct": 2.69,
+  "sol_market_cap_usd": 33946614758.941067,
+  "collected_at": "2026-12-17 12:33",
+  "collected_at_ts": 1797510818,
+  "tvl_24h_change_pct": 1.53,
   "tps_history": [
-    1940.2,
     1378.0,
     2038.6,
     1093.5,
@@ -598,10 +597,10 @@
     1196.8,
     1501.8,
     2543.3,
-    1905.9
+    1905.9,
+    1524.3
   ],
   "price_history": [
-    72.0,
     71.4,
     70.41,
     70.91,
@@ -630,6 +629,7 @@
     55.58,
     55.99,
     53.58,
-    54.19
+    54.19,
+    55.48
   ]
 }
