@@ -1,29 +1,29 @@
 # Solana Ecosystem Pulse
 
-_Snapshot: 2026-12-22 22:48 UTC — auto-generated, zero API keys._
+_Snapshot: 2026-12-23 05:08 UTC — auto-generated, zero API keys._
 
 ## ✓ No anomalies detected
 
 ## Network
 
-- **Epoch:** 1122 (15.63% complete, ~40.5h remaining)
-- **Throughput:** 2,396 TPS (60-sample avg), slot time 0.2163s
-- **Blocks:** height 462,772,824, total tx 572,385,857,018
+- **Epoch:** 1122 (39.99% complete, ~28.8h remaining)
+- **Throughput:** 1,496 TPS (60-sample avg), slot time 0.2162s
+- **Blocks:** height 462,878,037, total tx 572,425,697,806
 - **Median priority fee:** 0 μlamports
 
 ## Validators
 
-- **Active:** 637 · **delinquent:** 53 (0.117% of stake)
+- **Active:** 641 · **delinquent:** 49 (0.027% of stake)
 - **Total stake:** 416,281,809 SOL · avg commission 13.4%
 - **Decentralization:** 18 validators hold ≥33% of stake
 
 ## Economy
 
-- **SOL price:** $61.41 (24h 5.97%)
-- **DeFi TVL:** $4.01B (7d 2.73%, 30d -13.73%)
-- **DEX volume 24h:** $1.13B
-- **Protocol fees 24h:** $297.58k · 30d $9.79M
-- **Stablecoin supply:** $12.55B
+- **SOL price:** $58.55 (24h 1.41%)
+- **DeFi TVL:** $4.00B (7d 3.42%, 30d -14.37%)
+- **DEX volume 24h:** $854.35M
+- **Protocol fees 24h:** $345.06k · 30d $9.85M
+- **Stablecoin supply:** $12.47B
 - **SOL supply:** n/a circulating / n/a total
 
 ## Top validators by stake
