@@ -1,79 +1,75 @@
 {
   "rpc_healthy": true,
-  "epoch": 1125,
-  "absolute_slot": 486347154,
-  "block_height": 464346905,
-  "slot_index": 347154,
+  "epoch": 1126,
+  "absolute_slot": 486468465,
+  "block_height": 464468079,
+  "slot_index": 36465,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 80.36,
-  "transactions_count": 572964937326,
-  "epoch_hours_remaining": 9.4,
-  "tps_avg": 2152.4,
-  "slot_time_avg_s": 0.2162,
+  "epoch_progress_pct": 8.44,
+  "transactions_count": 573016315531,
+  "epoch_hours_remaining": 43.9,
+  "tps_avg": 2091.7,
+  "slot_time_avg_s": 0.2158,
   "median_priority_fee_microlamports": 0.0,
-  "validators_active": 637,
-  "validators_delinquent": 54,
-  "total_stake_sol": 416799548.0,
-  "delinquent_stake_pct": 0.068,
-  "avg_commission_pct": 13.8,
+  "validators_active": 638,
+  "validators_delinquent": 53,
+  "total_stake_sol": 415765459.0,
+  "delinquent_stake_pct": 0.057,
+  "avg_commission_pct": 13.6,
   "top_validators": [
     {
       "name": "CcaHc2L4\u2026",
-      "stake_sol": 17201335.0,
+      "stake_sol": 17221211.0,
       "commission": 7
     },
     {
       "name": "he1iusun\u2026",
-      "stake_sol": 16294941.0,
+      "stake_sol": 16295510.0,
       "commission": 0
     },
     {
       "name": "3N7s9zXM\u2026",
-      "stake_sol": 11146122.0,
+      "stake_sol": 11154319.0,
       "commission": 0
     },
     {
       "name": "51JBzSTU\u2026",
-      "stake_sol": 10434028.0,
+      "stake_sol": 10445423.0,
       "commission": 10
     },
     {
       "name": "8GbwASqd\u2026",
-      "stake_sol": 9883305.0,
+      "stake_sol": 9884768.0,
       "commission": 0
     },
     {
       "name": "26pV97Ce\u2026",
-      "stake_sol": 9060603.0,
+      "stake_sol": 9065285.0,
       "commission": 7
     },
     {
       "name": "CatzoSMU\u2026",
-      "stake_sol": 8942295.0,
+      "stake_sol": 8966481.0,
       "commission": 5
     },
     {
       "name": "9QU2QSxh\u2026",
-      "stake_sol": 8147841.0,
+      "stake_sol": 8154256.0,
       "commission": 7
     },
     {
       "name": "DumiCKHV\u2026",
-      "stake_sol": 6949443.0,
+      "stake_sol": 6950403.0,
       "commission": 0
     },
     {
       "name": "DdCNGDpP\u2026",
-      "stake_sol": 6595915.0,
+      "stake_sol": 6600848.0,
       "commission": 5
     }
   ],
   "validators_for_33pct_stake": 18,
   "tvl_history": [
-    [
-      1790553600,
-      6637792844
-    ],
     [
       1790640000,
       6457886522
@@ -428,14 +424,18 @@
     ],
     [
       1798243200,
-      4068544732
+      4106518355
+    ],
+    [
+      1798329600,
+      4045099539
     ]
   ],
-  "tvl_usd": 4068544732,
-  "tvl_7d_change_pct": 0.99,
-  "tvl_30d_change_pct": -12.1,
-  "stablecoin_supply_usd": 12489363432.0,
-  "stablecoin_supply_usd_pegged_usd": 12376382046.0,
+  "tvl_usd": 4045099539,
+  "tvl_7d_change_pct": -0.48,
+  "tvl_30d_change_pct": -13.47,
+  "stablecoin_supply_usd": 12424640770.0,
+  "stablecoin_supply_usd_pegged_usd": 12314872373.0,
   "dex_volume_history": [
     [
       1795737600,
@@ -555,21 +555,20 @@
     ],
     [
       1798243200,
-      1061305411.0
+      366659493.0
     ]
   ],
-  "dex_volume_24h_usd": 1061305411.0,
+  "dex_volume_24h_usd": 366659493.0,
   "dex_volume_7d_avg_usd": 1146406922.0,
-  "fees_24h_usd": 238340,
-  "fees_30d_usd": 9485969,
-  "sol_price_usd": 59.87,
-  "sol_price_24h_change_pct": -1.97,
-  "sol_market_cap_usd": 35733688508.75191,
-  "collected_at": "2026-12-26 21:29",
-  "collected_at_ts": 1798320562,
-  "tvl_24h_change_pct": -0.44,
+  "fees_24h_usd": 273881,
+  "fees_30d_usd": 9427203,
+  "sol_price_usd": 59.88,
+  "sol_price_24h_change_pct": 0.27,
+  "sol_market_cap_usd": 35728770371.93788,
+  "collected_at": "2026-12-27 04:46",
+  "collected_at_ts": 1798346764,
+  "tvl_24h_change_pct": -0.93,
   "tps_history": [
-    1524.3,
     1542.5,
     2096.6,
     1371.1,
@@ -598,10 +597,10 @@
     1554.8,
     1785.7,
     1952.6,
-    1553.7
+    1553.7,
+    2152.4
   ],
   "price_history": [
-    55.48,
     56.99,
     57.84,
     55.54,
@@ -630,6 +629,7 @@
     61.63,
     61.47,
     59.74,
-    59.91
+    59.91,
+    59.87
   ]
 }
