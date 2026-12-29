@@ -1,45 +1,45 @@
 # Solana Ecosystem Pulse
 
-_Snapshot: 2026-12-29 01:33 UTC — auto-generated, zero API keys._
+_Snapshot: 2026-12-29 14:40 UTC — auto-generated, zero API keys._
 
 ## ✓ No anomalies detected
 
 ## Network
 
-- **Epoch:** 1127 (80.94% complete, ~9.1h remaining)
-- **Throughput:** 2,151 TPS (60-sample avg), slot time 0.2163s
-- **Blocks:** height 465,212,744, total tx 573,323,699,369
+- **Epoch:** 1128 (31.37% complete, ~32.9h remaining)
+- **Throughput:** 2,275 TPS (60-sample avg), slot time 0.2172s
+- **Blocks:** height 465,430,562, total tx 573,411,831,236
 - **Median priority fee:** 0 μlamports
 
 ## Validators
 
-- **Active:** 639 · **delinquent:** 54 (0.01% of stake)
-- **Total stake:** 416,794,076 SOL · avg commission 13.6%
+- **Active:** 637 · **delinquent:** 56 (0.012% of stake)
+- **Total stake:** 416,325,776 SOL · avg commission 13.5%
 - **Decentralization:** 18 validators hold ≥33% of stake
 
 ## Economy
 
-- **SOL price:** $59.95 (24h 0.65%)
-- **DeFi TVL:** $4.06B (7d 2.64%, 30d -11.69%)
-- **DEX volume 24h:** $705.73M
-- **Protocol fees 24h:** $256.56k · 30d $9.37M
-- **Stablecoin supply:** $12.45B
+- **SOL price:** $59.65 (24h 1.45%)
+- **DeFi TVL:** $4.07B (7d 2.84%, 30d -11.52%)
+- **DEX volume 24h:** $1.17B
+- **Protocol fees 24h:** $292.79k · 30d $9.38M
+- **Stablecoin supply:** $12.50B
 - **SOL supply:** n/a circulating / n/a total
 
 ## Top validators by stake
 
 | Validator | Stake (SOL) | Commission |
 |---|---|---|
-| CcaHc2L4… | 17,230,478 | 7% |
-| he1iusun… | 16,299,722 | 0% |
-| 3N7s9zXM… | 11,346,919 | 0% |
-| 51JBzSTU… | 10,451,857 | 10% |
-| 8GbwASqd… | 9,886,366 | 0% |
-| 26pV97Ce… | 9,169,867 | 7% |
-| CatzoSMU… | 8,970,865 | 5% |
-| 9QU2QSxh… | 8,156,652 | 7% |
-| DumiCKHV… | 6,950,995 | 0% |
-| DdCNGDpP… | 6,606,114 | 5% |
+| CcaHc2L4… | 17,226,893 | 7% |
+| he1iusun… | 16,290,300 | 0% |
+| 3N7s9zXM… | 11,608,982 | 0% |
+| 51JBzSTU… | 10,514,677 | 10% |
+| 8GbwASqd… | 9,888,437 | 0% |
+| 26pV97Ce… | 9,174,047 | 7% |
+| CatzoSMU… | 9,050,842 | 5% |
+| 9QU2QSxh… | 8,165,233 | 7% |
+| DumiCKHV… | 6,955,106 | 0% |
+| DdCNGDpP… | 6,605,505 | 5% |
 
 ---
 _Data: Solana JSON-RPC, DeFiLlama, CoinGecko. See [dashboard](dashboard.html) for the interactive view._
