@@ -1,15 +1,15 @@
 {
   "rpc_healthy": true,
   "epoch": 1128,
-  "absolute_slot": 487573301,
-  "block_height": 465572285,
-  "slot_index": 277301,
+  "absolute_slot": 487676459,
+  "block_height": 465675351,
+  "slot_index": 380459,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 64.19,
-  "transactions_count": 573500004989,
-  "epoch_hours_remaining": 17.2,
-  "tps_avg": 2372.2,
-  "slot_time_avg_s": 0.2169,
+  "epoch_progress_pct": 88.07,
+  "transactions_count": 573552907964,
+  "epoch_hours_remaining": 5.7,
+  "tps_avg": 2516.7,
+  "slot_time_avg_s": 0.2159,
   "median_priority_fee_microlamports": 0.0,
   "validators_active": 636,
   "validators_delinquent": 57,
@@ -70,10 +70,6 @@
   ],
   "validators_for_33pct_stake": 18,
   "tvl_history": [
-    [
-      1790812800,
-      6462573635
-    ],
     [
       1790899200,
       6510464394
@@ -428,19 +424,19 @@
     ],
     [
       1798502400,
-      4071309803
+      4069757534
+    ],
+    [
+      1798588800,
+      4079893142
     ]
   ],
-  "tvl_usd": 4071309803,
-  "tvl_7d_change_pct": 3.0,
-  "tvl_30d_change_pct": -11.38,
-  "stablecoin_supply_usd": 12587068650.0,
-  "stablecoin_supply_usd_pegged_usd": 12480237297.0,
+  "tvl_usd": 4079893142,
+  "tvl_7d_change_pct": 1.31,
+  "tvl_30d_change_pct": -12.02,
+  "stablecoin_supply_usd": 12379590181.0,
+  "stablecoin_supply_usd_pegged_usd": 12271840561.0,
   "dex_volume_history": [
-    [
-      1795996800,
-      1242639379.0
-    ],
     [
       1796083200,
       1324952223.0
@@ -547,7 +543,7 @@
     ],
     [
       1798329600,
-      806879590.0
+      806879591.0
     ],
     [
       1798416000,
@@ -555,21 +551,24 @@
     ],
     [
       1798502400,
-      1179953557.0
+      618652314.0
+    ],
+    [
+      1798588800,
+      603244171.0
     ]
   ],
-  "dex_volume_24h_usd": 1179953557.0,
-  "dex_volume_7d_avg_usd": 1182436070.0,
-  "fees_24h_usd": 292793,
-  "fees_30d_usd": 9375590,
-  "sol_price_usd": 59.44,
-  "sol_price_24h_change_pct": -0.23,
-  "sol_market_cap_usd": 35460759470.476295,
-  "collected_at": "2026-12-29 23:12",
-  "collected_at_ts": 1798585950,
-  "tvl_24h_change_pct": 0.35,
+  "dex_volume_24h_usd": 603244171.0,
+  "dex_volume_7d_avg_usd": 1063926187.0,
+  "fees_24h_usd": 324964,
+  "fees_30d_usd": 9395763,
+  "sol_price_usd": 60.17,
+  "sol_price_24h_change_pct": -0.07,
+  "sol_market_cap_usd": 35902809124.46412,
+  "collected_at": "2026-12-30 05:24",
+  "collected_at_ts": 1798608259,
+  "tvl_24h_change_pct": 0.56,
   "tps_history": [
-    1618.6,
     1730.0,
     1376.9,
     932.9,
@@ -598,10 +597,10 @@
     1870.0,
     2177.2,
     2151.2,
-    2275.1
+    2275.1,
+    2372.2
   ],
   "price_history": [
-    60.22,
     59.91,
     59.34,
     59.84,
@@ -630,6 +629,7 @@
     59.19,
     58.97,
     59.95,
-    59.65
+    59.65,
+    59.44
   ]
 }
