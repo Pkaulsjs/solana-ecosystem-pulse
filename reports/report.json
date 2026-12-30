@@ -1,21 +1,21 @@
 {
   "rpc_healthy": true,
   "epoch": 1129,
-  "absolute_slot": 487816506,
-  "block_height": 465815358,
-  "slot_index": 88506,
+  "absolute_slot": 487980084,
+  "block_height": 465978820,
+  "slot_index": 252084,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 20.49,
-  "transactions_count": 573612223923,
-  "epoch_hours_remaining": 38.2,
-  "tps_avg": 2159.1,
-  "slot_time_avg_s": 0.2164,
+  "epoch_progress_pct": 58.35,
+  "transactions_count": 573715415302,
+  "epoch_hours_remaining": 20.0,
+  "tps_avg": 2550.6,
+  "slot_time_avg_s": 0.2166,
   "median_priority_fee_microlamports": 0.0,
-  "validators_active": 638,
-  "validators_delinquent": 55,
+  "validators_active": 636,
+  "validators_delinquent": 57,
   "total_stake_sol": 417168761.0,
-  "delinquent_stake_pct": 0.033,
-  "avg_commission_pct": 13.7,
+  "delinquent_stake_pct": 0.038,
+  "avg_commission_pct": 13.9,
   "top_validators": [
     {
       "name": "CcaHc2L4\u2026",
@@ -428,14 +428,14 @@
     ],
     [
       1798588800,
-      4095129793
+      4058394722
     ]
   ],
-  "tvl_usd": 4095129793,
-  "tvl_7d_change_pct": 1.69,
-  "tvl_30d_change_pct": -11.69,
-  "stablecoin_supply_usd": 12355281844.0,
-  "stablecoin_supply_usd_pegged_usd": 12247405017.0,
+  "tvl_usd": 4058394722,
+  "tvl_7d_change_pct": 0.78,
+  "tvl_30d_change_pct": -12.49,
+  "stablecoin_supply_usd": 12340904375.0,
+  "stablecoin_supply_usd_pegged_usd": 12229920145.0,
   "dex_volume_history": [
     [
       1796083200,
@@ -555,21 +555,20 @@
     ],
     [
       1798588800,
-      1130891379.0
+      1144383477.0
     ]
   ],
-  "dex_volume_24h_usd": 1130891379.0,
+  "dex_volume_24h_usd": 1144383477.0,
   "dex_volume_7d_avg_usd": 1138391116.0,
   "fees_24h_usd": 324964,
   "fees_30d_usd": 9395763,
-  "sol_price_usd": 60.33,
-  "sol_price_24h_change_pct": 1.53,
-  "sol_market_cap_usd": 35999496920.06557,
-  "collected_at": "2026-12-30 13:48",
-  "collected_at_ts": 1798638499,
-  "tvl_24h_change_pct": 0.74,
+  "sol_price_usd": 59.97,
+  "sol_price_24h_change_pct": 1.05,
+  "sol_market_cap_usd": 35791642360.499626,
+  "collected_at": "2026-12-30 23:38",
+  "collected_at_ts": 1798673923,
+  "tvl_24h_change_pct": -0.32,
   "tps_history": [
-    1376.9,
     932.9,
     1766.3,
     1830.8,
@@ -598,10 +597,10 @@
     2151.2,
     2275.1,
     2372.2,
-    2516.7
+    2516.7,
+    2159.1
   ],
   "price_history": [
-    59.34,
     59.84,
     59.93,
     60.1,
@@ -630,6 +629,7 @@
     59.95,
     59.65,
     59.44,
-    60.17
+    60.17,
+    60.33
   ]
 }
