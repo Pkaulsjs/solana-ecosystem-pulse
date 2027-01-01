@@ -1,15 +1,15 @@
 {
   "rpc_healthy": true,
   "epoch": 1131,
-  "absolute_slot": 488629657,
-  "block_height": 466628126,
-  "slot_index": 37657,
+  "absolute_slot": 488774134,
+  "block_height": 466772516,
+  "slot_index": 182134,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 8.72,
-  "transactions_count": 574046820682,
-  "epoch_hours_remaining": 43.8,
-  "tps_avg": 2342.1,
-  "slot_time_avg_s": 0.2163,
+  "epoch_progress_pct": 42.16,
+  "transactions_count": 574140828741,
+  "epoch_hours_remaining": 27.8,
+  "tps_avg": 3230.7,
+  "slot_time_avg_s": 0.2161,
   "median_priority_fee_microlamports": 0.0,
   "validators_active": 636,
   "validators_delinquent": 58,
@@ -428,14 +428,14 @@
     ],
     [
       1798761600,
-      4103017082
+      4066544925
     ]
   ],
-  "tvl_usd": 4103017082,
-  "tvl_7d_change_pct": 0.18,
-  "tvl_30d_change_pct": -12.74,
-  "stablecoin_supply_usd": 12397578268.0,
-  "stablecoin_supply_usd_pegged_usd": 12288948812.0,
+  "tvl_usd": 4066544925,
+  "tvl_7d_change_pct": -0.71,
+  "tvl_30d_change_pct": -13.52,
+  "stablecoin_supply_usd": 12374893178.0,
+  "stablecoin_supply_usd_pegged_usd": 12266216529.0,
   "dex_volume_history": [
     [
       1796256000,
@@ -555,21 +555,20 @@
     ],
     [
       1798761600,
-      1243748878.0
+      1198038512.0
     ]
   ],
-  "dex_volume_24h_usd": 1243748878.0,
+  "dex_volume_24h_usd": 1198038512.0,
   "dex_volume_7d_avg_usd": 1133712772.0,
   "fees_24h_usd": 363744,
   "fees_30d_usd": 9312707,
-  "sol_price_usd": 60.25,
-  "sol_price_24h_change_pct": -3.56,
-  "sol_market_cap_usd": 35930754893.472946,
-  "collected_at": "2027-01-01 14:39",
-  "collected_at_ts": 1798814369,
-  "tvl_24h_change_pct": 4.78,
+  "sol_price_usd": 58.52,
+  "sol_price_24h_change_pct": -2.13,
+  "sol_market_cap_usd": 34933963264.492035,
+  "collected_at": "2027-01-01 23:20",
+  "collected_at_ts": 1798845616,
+  "tvl_24h_change_pct": 0.24,
   "tps_history": [
-    2040.8,
     1478.5,
     2396.5,
     1496.4,
@@ -598,10 +597,10 @@
     2477.5,
     2071.0,
     2331.8,
-    2145.6
+    2145.6,
+    2342.1
   ],
   "price_history": [
-    58.04,
     57.21,
     61.41,
     58.55,
@@ -630,6 +629,7 @@
     61.2,
     62.59,
     59.74,
-    59.84
+    59.84,
+    60.25
   ]
 }
