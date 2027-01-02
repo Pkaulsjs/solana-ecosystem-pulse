@@ -1,15 +1,15 @@
 {
   "rpc_healthy": true,
   "epoch": 1131,
-  "absolute_slot": 488872402,
-  "block_height": 466870748,
-  "slot_index": 280402,
+  "absolute_slot": 489005217,
+  "block_height": 467003518,
+  "slot_index": 413217,
   "slots_in_epoch": 432000,
-  "epoch_progress_pct": 64.91,
-  "transactions_count": 574202773511,
-  "epoch_hours_remaining": 16.8,
-  "tps_avg": 2436.2,
-  "slot_time_avg_s": 0.2157,
+  "epoch_progress_pct": 95.65,
+  "transactions_count": 574265048748,
+  "epoch_hours_remaining": 2.1,
+  "tps_avg": 2133.8,
+  "slot_time_avg_s": 0.2166,
   "median_priority_fee_microlamports": 0.0,
   "validators_active": 636,
   "validators_delinquent": 58,
@@ -424,18 +424,18 @@
     ],
     [
       1798761600,
-      4070267882
+      4070692934
     ],
     [
       1798848000,
-      4013119139
+      3972529383
     ]
   ],
-  "tvl_usd": 4013119139,
-  "tvl_7d_change_pct": -2.27,
-  "tvl_30d_change_pct": -13.98,
-  "stablecoin_supply_usd": 12374923213.0,
-  "stablecoin_supply_usd_pegged_usd": 12266164073.0,
+  "tvl_usd": 3972529383,
+  "tvl_7d_change_pct": -3.26,
+  "tvl_30d_change_pct": -14.85,
+  "stablecoin_supply_usd": 12391013560.0,
+  "stablecoin_supply_usd_pegged_usd": 12281150934.0,
   "dex_volume_history": [
     [
       1796342400,
@@ -551,25 +551,24 @@
     ],
     [
       1798761600,
-      557256430.0
+      1051522272.0
     ],
     [
       1798848000,
-      564436072.0
+      1146073649.0
     ]
   ],
-  "dex_volume_24h_usd": 564436072.0,
-  "dex_volume_7d_avg_usd": 1035372477.0,
+  "dex_volume_24h_usd": 1146073649.0,
+  "dex_volume_7d_avg_usd": 1105981883.0,
   "fees_24h_usd": 340814,
   "fees_30d_usd": 9289939,
-  "sol_price_usd": 57.68,
-  "sol_price_24h_change_pct": -3.82,
-  "sol_market_cap_usd": 34436422520.3902,
-  "collected_at": "2027-01-02 05:14",
-  "collected_at_ts": 1798866858,
-  "tvl_24h_change_pct": -1.99,
+  "sol_price_usd": 57.45,
+  "sol_price_24h_change_pct": -5.62,
+  "sol_market_cap_usd": 34284180544.847565,
+  "collected_at": "2027-01-02 13:12",
+  "collected_at_ts": 1798895544,
+  "tvl_24h_change_pct": -3.18,
   "tps_history": [
-    2396.5,
     1496.4,
     1308.0,
     2331.1,
@@ -598,10 +597,10 @@
     2331.8,
     2145.6,
     2342.1,
-    3230.7
+    3230.7,
+    2436.2
   ],
   "price_history": [
-    61.41,
     58.55,
     58.99,
     59.06,
@@ -630,6 +629,7 @@
     59.74,
     59.84,
     60.25,
-    58.52
+    58.52,
+    57.68
   ]
 }
